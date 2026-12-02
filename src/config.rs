@@ -75,7 +75,7 @@ lazy_static::lazy_static! {
     pub static ref DEFAULT_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new({
         let mut map = HashMap::new();
         map.insert("allow-auto-disconnect".to_owned(), "Y".to_owned());
-        map.insert("auto-disconnect-timeout".to_owned(), "10".to_owned());
+        map.insert("auto-disconnect-timeout".to_owned(), "90".to_owned());
         map
     });
     pub static ref OVERWRITE_SETTINGS: RwLock<HashMap<String, String>> = Default::default();
